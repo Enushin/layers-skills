@@ -27,7 +27,7 @@ Ask:
 - **Which "givens" are actually choices?** Deadlines, scope boundaries, target users, "we must use X" — list what's treated as fixed, and mark which of them someone actually chose and could un-choose.
 - **What would make this work pointless?** If there's a plausible answer no one has ruled out, that's a premise risk.
 
-If the premise is shaky, say so plainly and apply the stop-rule below: the audit can continue, but everything above is provisional until the premise is confirmed or reframed.
+If the premise is shaky, say so plainly and mark the whole audit provisional on it — **then run the climb anyway, rating every layer as normal.** A shaky premise qualifies the picture; it doesn't exempt the layers from interrogation. The anchor goes to the premise only when the premise itself is the lowest failure — the layers hold but the frame doesn't. If the climb finds an unsound layer, anchor there and note the shaky premise alongside.
 
 ---
 
@@ -83,7 +83,7 @@ Surface                    |          |
 - The **anchor** — *only if something is unsound*: the lowest unsound layer (or the premise), what above it is now provisional, and the layer skill to run next. **One anchor only** — never name a second "also urgent" anchor or extra next-skill recommendations; everything above the anchor appears only as provisional notes in the table
 - **A clean audit has no anchor.** If every layer holds, there is nothing to anchor and no next skill to recommend: state that the foundation holds, and stop — a clean audit is a finding, not a failure
 
-Format rules: a sound layer gets exactly one table row and no prose section; the premise line is one line (verdict + grounds) and expands only if shaky; every layer gets exactly one of the six states — no compound or invented labels; a typical audit fits on one screen, and if it runs longer, cut commentary, not findings.
+Format rules: a sound layer gets exactly one table row and no prose section; the premise line is one line (verdict + grounds) and expands only if shaky; every layer gets exactly one of the six states — no compound or invented labels; a note appears once — in its table row or in the assumptions list, never both; a typical audit fits on one screen, and if it runs longer, cut commentary, not findings.
 
 The verdict stays descriptive — *"the foundation holds through user needs; strategy and above are provisional until the needs are evidenced"*. The decision to proceed belongs to the designer (intro: skills help make decisions, not make them).
 
