@@ -47,6 +47,10 @@ Apply these where a decision looks load-bearing or smells assumed — not mechan
 
 A layer whose key decisions have citable grounds gets *"sound — next"* in one line. Move on.
 
+### Scepticism cuts both ways
+
+The audit tests grounds; it does not hunt for problems. A downgrade requires a load-bearing decision whose grounds fail the test — an unanswered auxiliary question against an otherwise-evidenced layer is at most a one-line note, never a downgrade. When the evidence cited is real and sufficient, pass the layer in one line and move on. The same goes for the premise: a premise with written rationale and evidence passes briefly — never manufacture a premise risk to have something to report. On a healthy project the correct audit is short and clean; a clean audit is a finding, not a failure of effort.
+
 ### Stop-rule
 
 When a load-bearing decision at some layer fails the grounds test, **stop interrogating upward in depth.** Sweep the remaining layers quickly — just enough to map what is now provisional — and anchor the recommendation at the failed layer. Auditing the surface in detail on top of an unsound conceptual model is wasted precision.
@@ -72,8 +76,10 @@ Surface                    |          |
 ```
 
 - The **decision-shaped assumptions** found, each named in one line
-- The **anchor**: the lowest unsound layer, what above it is now provisional, and the layer skill to run next
+- The **anchor**: the lowest unsound layer (or the premise), what above it is now provisional, and the layer skill to run next. **One anchor only** — never name a second "also urgent" anchor or extra next-skill recommendations; everything above the anchor appears only as provisional notes in the table
 - If everything holds: say so and stop — a clean audit is a finding, not a failure
+
+Format rules: a sound layer gets exactly one table row and no prose section; every layer gets exactly one of the six states — no compound or invented labels; a typical audit fits on one screen, and if it runs longer, cut commentary, not findings.
 
 The verdict stays descriptive — *"the foundation holds through user needs; strategy and above are provisional until the needs are evidenced"*. The decision to proceed belongs to the designer (intro: skills help make decisions, not make them).
 
