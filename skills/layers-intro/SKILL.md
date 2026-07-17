@@ -1,6 +1,6 @@
 ---
 name: layers-intro
-description: Framework orientation for Layers of Product Design — load this first; provides the context all other skills depend on
+description: Framework orientation for Layers of Product Design — load this first; provides the context all other skills depend on. Entry point when the user says "layers-skills" or asks to work on a design problem by layer — load this, then route to the best-fitting layers-* skill (orient when the layer is unclear, audit before big commitments or recurring failures, otherwise the specific layer skill)
 ---
 
 # /layers-intro
