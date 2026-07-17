@@ -16,6 +16,7 @@ Load `/layers-intro` at the start of any session. It provides the framework cont
 |---|---|
 | [`/layers-intro`](skills/layers-intro/SKILL.md) | Framework orientation — load this first |
 | [`/layers-orient`](skills/layers-orient/SKILL.md) | Diagnostic audit across all seven layers; identifies where to focus |
+| [`/layers-audit`](skills/layers-audit/SKILL.md) | Adversarial bottom-up audit — premise gate, then verification of the grounds behind each layer's decisions |
 
 ---
 
@@ -50,7 +51,7 @@ Layers have *logical dependency* — lower layers are foundations for upper ones
 
 **Reality** → **Problem space** (observed behaviour → domain → user needs) → **Solution space** (strategy → conceptual model → interaction structure → surface) → **Reality**
 
-The most neglected layer is almost always the conceptual model: the objects, relationships, states, and vocabulary the product works with. If you're unsure where to start, run `/layers-orient`.
+The most neglected layer is almost always the conceptual model: the objects, relationships, states, and vocabulary the product works with. If you're unsure where to start, run `/layers-orient`. If you're about to bet heavily on the current picture being right, run `/layers-audit` first.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: layers-orient
-description: Diagnostic audit across all seven layers — identifies the bottleneck layer and recommends where to focus
+description: Diagnostic audit across all seven layers — identifies the bottleneck layer and recommends where to focus. Rapid and trusting; for adversarial verification of foundations use /layers-audit
 ---
 
 # /layers-orient
@@ -10,6 +10,8 @@ description: Diagnostic audit across all seven layers — identifies the bottlen
 Orient is a rapid diagnostic — the front door for finding the **live decisions** the other skills then work. It maps the current state of decisions across all seven layers, identifies the bottleneck — the lowest layer with unresolved or risky decisions — and recommends where to focus next.
 
 It is not a deep dive into any layer. That's what the individual layer skills are for. Orient answers the prior question: *which layer deserves attention most urgently?* Keep it fast and light — the output is a short audit and one recommendation, not a report.
+
+Orient records what it's told. When the stakes justify scepticism — a major commitment ahead, or problems that keep recurring despite fixes — hand over to `/layers-audit`, which verifies the grounds behind each claimed decision instead of trusting it.
 
 **What it assesses:**
 - Whether key decisions have been made at each layer, and how solidly

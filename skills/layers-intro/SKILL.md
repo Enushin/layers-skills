@@ -28,6 +28,8 @@ Load this skill at the start of any design session. It provides the framework co
 
 The layers are not a linear process. Enter anywhere — but always check whether the foundations below are sound.
 
+**Beneath the layers: the premise.** The ladder assumes the work itself is justified — that this is the right problem, and that its "given" constraints really are given. That framing is not a numbered layer; it sits beneath all seven. `/layers-audit` checks it explicitly (the premise gate) before verifying the layers bottom-up. (Strategy — layer 4 — chooses *within* the frame; the premise questions the frame itself.)
+
 *Inspired by Jesse James Garrett's* The Elements of User Experience *(2000).*
 
 ---
@@ -120,6 +122,7 @@ When writing Mermaid diagrams, use `<br/>` for line breaks inside node labels �
 ## Where to start
 
 - **Not sure where to focus?** → `/layers-orient` — rapid diagnostic across all seven layers
+- **About to commit heavily, or fixing something that keeps failing?** → `/layers-audit` — adversarial bottom-up verification, premise included
 - **Know which layer you're at?** → jump directly to that skill
 
 Skills: `/layers-observed-behaviour` · `/layers-domain` · `/layers-user-needs` · `/layers-product-strategy` · `/layers-conceptual-model` · `/layers-interaction-flow` · `/layers-surface`
