@@ -1,0 +1,8 @@
+# Local CCAGI harness state (not part of this project)
+.ai/
+.ccidb/
+
+# Eval/iteration scratch (live-trial, iter-improve harness runs, transcripts)
+.mso/
+
+.DS_Store
